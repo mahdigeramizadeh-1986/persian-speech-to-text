@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# VOSK model
+vosk-model-fa-0.42/
+
+# Audio files and data
+wav_files/
+my_audio_data/
+
+# Output files
+*.xlsx
+*.txt
